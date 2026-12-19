@@ -1,0 +1,21 @@
+# Terraform files
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plans
+*.tfplan
+
+# Sensitive variable files
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Local configuration
+.terraformrc
+terraform.rc
+
+# Credentials
+.env
+*.pem
