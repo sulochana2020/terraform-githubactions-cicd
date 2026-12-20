@@ -12,7 +12,10 @@ output "aws_user_arn" {
 module "vpc" {
   source = "./modules/vpc"
 
-  vpc_cidr     = var.vpc_cidr
-  project_name = var.project_name
-  environment  = var.environment
+  vpc_cidr          = var.vpc_cidr
+  subnet_cidr       = var.subnet_cidr
+  project_name      = var.project_name
+  environment       = var.environment
+
+  availability_zone = var.availability_zone
 }
