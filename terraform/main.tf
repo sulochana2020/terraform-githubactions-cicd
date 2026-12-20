@@ -9,3 +9,10 @@ output "aws_user_arn" {
   description = "Authenticated AWS identity"
   value       = data.aws_caller_identity.current.arn
 }
+module "vpc" {
+  source = "./modules/vpc"
+
+  vpc_cidr     = var.vpc_cidr
+  project_name = var.project_name
+  environment  = var.environment
+}

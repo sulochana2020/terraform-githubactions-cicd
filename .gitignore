@@ -1,21 +1,30 @@
-# Terraform files
-.terraform/
-
-# Terraform state
+# Terraform
+**/.terraform/*
 *.tfstate
 *.tfstate.*
-
-# Terraform plans
 *.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
-# Sensitive variable files
-*.auto.tfvars
-*.auto.tfvars.json
-
-# Local configuration
-.terraformrc
-terraform.rc
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+!terraform/environments/*.example.tfvars
 
 # Credentials
+.aws/
 .env
-*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Ignore local variable files
+*.tfvars
+*.tfvars.json
+
+# Allow environment configuration files
+!terraform/environments/*.tfvars
